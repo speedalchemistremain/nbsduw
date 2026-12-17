@@ -1,0 +1,29 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+.venv/
+.env
+.env.*
+!.env.example
+data/
+runs/
+*.key
+*.pem
+*.npz
+*.feather
+*.arrow
+*.dylib
+*.so
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+coinbase-key.json
+cdp_api_key.json
+*.partial
+
+# dashboard
+dashboard/cache/
+*.log
+*.bak*
